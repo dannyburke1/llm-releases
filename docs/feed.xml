@@ -4,8 +4,17 @@
     <title>LLM Releases</title>
     <link>https://dannyburke1.github.io/llm-releases</link>
     <description>New model releases across cloud providers</description>
-    <lastBuildDate>Wed, 02 Dec 2026 05:32:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:59:03 +0000</lastBuildDate>
     <atom:link href="https://dannyburke1.github.io/llm-releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</link>
+      <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. 
+Each AWS AI Factory combines AI accelerators, high-performance networking, compute, </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">db16f068b4bdadf3</guid>
+    </item>
     <item>
       <title>Claude Managed Agents for Amazon Bedrock is now available in preview</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
@@ -440,15 +449,6 @@ Claude Sonnet 5 delivers strong performance across coding, professional work, an
       <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
       <category>AWS Bedrock</category>
       <guid isPermaLink="false">031d4382f01a71d2</guid>
-    </item>
-    <item>
-      <title>Claude Opus 4.8 is now available in AWS GovCloud (US)</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/05/claude-opus-4.8-aws-govcloud-us</link>
-      <description>AWS GovCloud (US)  now offers Claude Opus 4.8 -- Anthropic&#x27;s most capable generally available model to date -- delivering meaningful advances across agentic coding, professional knowledge work, and long-running autonomous tasks for developers and enterprises building production AI applications. 
-Claude Opus 4.8 can perform longer autonomous runs, deeper reasoning, and consistency to be trusted with production work. For coding, the Opus 4.8 reads codebases like an engineer, plans before it edits,</description>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-      <category>AWS Bedrock</category>
-      <guid isPermaLink="false">2b815ef44e08edf5</guid>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "id": "db16f068b4bdadf3",
+    "provider": "AWS Bedrock",
+    "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers\u2019 own data centers",
+    "description": "AWS AI Factories now offer\u00a0Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers\u2019 own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers\u2019 data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. \nEach AWS AI Factory combines AI accelerators, high-performance networking, compute, ",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "date": "2026-12-02",
+    "regions": []
+  },
+  {
     "id": "7be382be4d7a45f7",
     "provider": "AWS Bedrock",
     "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
