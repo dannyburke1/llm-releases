@@ -1,5 +1,17 @@
 [
   {
+    "id": "ce389de28de5271b",
+    "provider": "AWS Bedrock",
+    "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+    "description": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.\nWith the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency ",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+    "date": "2026-12-07",
+    "regions": [
+      "Asia Pacific (Osaka)",
+      "Asia Pacific (Tokyo)"
+    ]
+  },
+  {
     "id": "db16f068b4bdadf3",
     "provider": "AWS Bedrock",
     "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers\u2019 own data centers",

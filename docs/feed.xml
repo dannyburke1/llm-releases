@@ -4,8 +4,17 @@
     <title>LLM Releases</title>
     <link>https://dannyburke1.github.io/llm-releases</link>
     <description>New model releases across cloud providers</description>
-    <lastBuildDate>Mon, 07 Dec 2026 21:33:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:07:13 +0000</lastBuildDate>
     <atom:link href="https://dannyburke1.github.io/llm-releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/</link>
+      <description>Anthropic&#x27;s Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.
+With the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency </description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">ce389de28de5271b</guid>
+    </item>
     <item>
       <title>AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</link>
@@ -440,15 +449,6 @@ The Neuron C</description>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
       <category>Azure OpenAI</category>
       <guid isPermaLink="false">d7997256db8629ae</guid>
-    </item>
-    <item>
-      <title>Claude Sonnet 5 is now available on AWS</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/06/claude-sonnet-5-now-available-on-aws</link>
-      <description>AWS now offers Claude Sonnet 5 - Anthropic&#x27;s most capable Sonnet model and the first Sonnet model of Anthropic’s latest generation - bringing top-tier intelligence at Sonnet pricing for coding, agents, and everyday professional work at scale. 
-Claude Sonnet 5 delivers strong performance across coding, professional work, and agentic tasks while maintaining the balance of capability, cost, and speed that teams get from Sonnet. For coding, it navigates large codebases, lands multi-file changes, and</description>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-      <category>AWS Bedrock</category>
-      <guid isPermaLink="false">031d4382f01a71d2</guid>
     </item>
   </channel>
 </rss>
