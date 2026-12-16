@@ -1,5 +1,14 @@
 [
   {
+    "id": "10499135de9ed298",
+    "provider": "AWS Bedrock",
+    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+    "description": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). \nWith this launch, finance teams can allocate spend on each model or",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+    "date": "2026-12-15",
+    "regions": []
+  },
+  {
     "id": "ce389de28de5271b",
     "provider": "AWS Bedrock",
     "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",

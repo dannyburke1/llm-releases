@@ -4,8 +4,17 @@
     <title>LLM Releases</title>
     <link>https://dannyburke1.github.io/llm-releases</link>
     <description>New model releases across cloud providers</description>
-    <lastBuildDate>Tue, 15 Dec 2026 04:43:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:33:44 +0000</lastBuildDate>
     <atom:link href="https://dannyburke1.github.io/llm-releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS Cost Categories now supports Amazon Bedrock product attributes</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/</link>
+      <description>AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). 
+With this launch, finance teams can allocate spend on each model or</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">10499135de9ed298</guid>
+    </item>
     <item>
       <title>Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/</link>
@@ -441,14 +450,6 @@ The Neuron C</description>
       <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
       <category>AWS Bedrock</category>
       <guid isPermaLink="false">e5d940996f131385</guid>
-    </item>
-    <item>
-      <title>[Launched] Generally available: Anthropic Claude Sonnet 5 on Azure Databricks</title>
-      <link>https://azure.microsoft.com/updates?id=567194</link>
-      <description>Azure Databricks now supports Anthropic Claude Sonnet 5 through Azure Databricks AI Model Serving. Claude Sonnet 5 is Anthropic&#x27;s most agentic Sonnet model to date, delivering near-Opus-level intelligence with Sonnet&#x27;s cost efficiency and speed. Designed</description>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Azure OpenAI</category>
-      <guid isPermaLink="false">d7997256db8629ae</guid>
     </item>
   </channel>
 </rss>
