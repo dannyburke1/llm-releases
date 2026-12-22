@@ -1,5 +1,23 @@
 [
   {
+    "id": "4505bf91cb4e63b7",
+    "provider": "AWS Bedrock",
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+    "description": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. \nClaude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts ",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+    "date": "2026-12-21",
+    "regions": []
+  },
+  {
+    "id": "8aaefe33bf1e3249",
+    "provider": "AWS Bedrock",
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+    "description": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. \nClaude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work.",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+    "date": "2026-12-21",
+    "regions": []
+  },
+  {
     "id": "10499135de9ed298",
     "provider": "AWS Bedrock",
     "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",

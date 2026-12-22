@@ -4,8 +4,26 @@
     <title>LLM Releases</title>
     <link>https://dannyburke1.github.io/llm-releases</link>
     <description>New model releases across cloud providers</description>
-    <lastBuildDate>Mon, 21 Dec 2026 17:42:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:39:41 +0000</lastBuildDate>
     <atom:link href="https://dannyburke1.github.io/llm-releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/</link>
+      <description>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. 
+Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts </description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">4505bf91cb4e63b7</guid>
+    </item>
+    <item>
+      <title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/</link>
+      <description>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. 
+Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">8aaefe33bf1e3249</guid>
+    </item>
     <item>
       <title>AWS Cost Categories now supports Amazon Bedrock product attributes</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/</link>
@@ -433,23 +451,6 @@ Why: We want to make Gemini the most helpful AI assistant for everyone. With Gem
       <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
       <category>Google</category>
       <guid isPermaLink="false">e8d859db79d00c46</guid>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Open AI GPT-5.6 on Azure Databricks</title>
-      <link>https://azure.microsoft.com/updates?id=567431</link>
-      <description>Open AI GPT-5.6 is now available on Azure Databricks. You can use GPT 5.6 (purchased on Microsoft Foundry) via Model Serving Endpoint in Azure Databricks. Through integrations across Foundry and Azure Databricks, you can securely build, deploy, and manage</description>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Azure OpenAI</category>
-      <guid isPermaLink="false">c8df5a1ec5a6763c</guid>
-    </item>
-    <item>
-      <title>AWS Neuron 2.31.0 now available with NKI 0.5.0 and UltraServer Operator</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/07/aws-announce-neuron-2-31-0</link>
-      <description>AWS Neuron 2.31.0 is now available, introducing NKI 0.5.0 with new MX FP8 scale dtype support, tensor indirection on compute operations for fewer instructions in indexed access patterns, and new NkiTensor view APIs for zero-cost tensor layout transformations. This release also introduces the Neuron UltraServer Operator for Amazon EKS in public beta, automating UltraServer discovery, workload allocation, and resource claim generation for Trainium UltraServer workloads on Amazon EKS. 
-The Neuron C</description>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-      <category>AWS Bedrock</category>
-      <guid isPermaLink="false">e5d940996f131385</guid>
     </item>
   </channel>
 </rss>
