@@ -1,5 +1,14 @@
 [
   {
+    "id": "ed406529dac78769",
+    "provider": "AWS Bedrock",
+    "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+    "description": "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document processing, information extraction, and parallel agentic coding on Kimi K3.2 Flash, which delivers fast, cost-efficient results. \nAccording to Moonshot AI, Kimi K3.2 Flash is its first Flash model, an open-weight, natively multi",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+    "date": "2026-12-30",
+    "regions": []
+  },
+  {
     "id": "4505bf91cb4e63b7",
     "provider": "AWS Bedrock",
     "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",

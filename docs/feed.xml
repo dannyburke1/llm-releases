@@ -4,8 +4,17 @@
     <title>LLM Releases</title>
     <link>https://dannyburke1.github.io/llm-releases</link>
     <description>New model releases across cloud providers</description>
-    <lastBuildDate>Thu, 31 Dec 2026 16:07:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:28:45 +0000</lastBuildDate>
     <atom:link href="https://dannyburke1.github.io/llm-releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kimi K3.2 Flash now available on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/</link>
+      <description>Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document processing, information extraction, and parallel agentic coding on Kimi K3.2 Flash, which delivers fast, cost-efficient results. 
+According to Moonshot AI, Kimi K3.2 Flash is its first Flash model, an open-weight, natively multi</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AWS Bedrock</category>
+      <guid isPermaLink="false">ed406529dac78769</guid>
+    </item>
     <item>
       <title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/</link>
@@ -437,20 +446,6 @@ Claude Opus 5 delivers advances in coding, understanding and navigating codebase
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
       <category>AWS Bedrock</category>
       <guid isPermaLink="false">e7624f53d04ea0c6</guid>
-    </item>
-    <item>
-      <title>3.6 Flash: An upgraded model for your daily life</title>
-      <link>https://gemini.google/release-notes/</link>
-      <description>We’re introducing Gemini 3.6 Flash, an upgraded version of our Flash model, to help you tackle everyday tasks. Try using it for quick tasks like analyzing several documents or multi-step projects like building a working prototype with the Canvas tool.
-We&#x27;re excited to bring this model to all Gemini app users globally. To access, select &quot;3.6 Flash&quot; in the model drop down.
-
-
-
-
-Why: We want to make Gemini the most helpful AI assistant for everyone. With Gemini 3.6 Flash, you can now tackle your eve</description>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Google</category>
-      <guid isPermaLink="false">e8d859db79d00c46</guid>
     </item>
   </channel>
 </rss>
